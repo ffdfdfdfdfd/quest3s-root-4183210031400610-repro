@@ -1,0 +1,69 @@
+ok   symbol sk_reuseport_prog_free == 0xffffffc008f4e13c
+ok   symbol __bpf_prog_put == 0xffffffc008381398
+ok   symbol bpf_prog_free == 0xffffffc00837dafc
+ok   symbol bpf_prog_run_save_cb.59604 == 0xffffffc008f65b7c
+ok   symbol reuseport_select_sock == 0xffffffc008f65994
+ok   symbol reuseport_attach_prog == 0xffffffc008f6621c
+ok   symbol reuseport_detach_prog == 0xffffffc008f660cc
+ok   symbol __do_sys_capset == 0xffffffc0081dbdd8
+ok   symbol commit_creds == 0xffffffc00820b6cc
+ok   symbol begin_new_exec == 0xffffffc0084fa840
+ok   symbol posix_cpu_timers_exit == 0xffffffc0082c085c
+ok   symbol exit_itimers == 0xffffffc0082bf100
+ok   symbol root_user == 0xffffffc00a7083f8
+ok   symbol init_user_ns == 0xffffffc00a8410d8
+ok   symbol init_groups == 0xffffffc00a7083f0
+ok   gadget is __do_sys_capset+0x1f0
+ok   0xffffffc0081dbfc8: mov x0, x20 [got mov x0, x20]
+ok   0xffffffc0081dbfcc: bl #0xffffffc00820b6cc [got bl #0xffffffc00820b6cc]
+ok   0xffffffc0081dbfd0: mov x0, xzr [got mov x0, xzr]
+ok   0xffffffc0081dbfd4: b #0xffffffc0081dbe2c [got b #0xffffffc0081dbe2c]
+ok   0xffffffc0081dbe2c: mrs x8, sp_el0 [got mrs x8, sp_el0]
+ok   0xffffffc0081dbe34: ldur x9, [x29, #-8] [got ldur x9, [x29, #-8]]
+ok   0xffffffc0081dbe40: ldp x20, x19, [sp, #0x60] [got ldp x20, x19, [sp, #0x60]]
+ok   0xffffffc0081dbe44: ldp x22, x21, [sp, #0x50] [got ldp x22, x21, [sp, #0x50]]
+ok   0xffffffc0081dbe48: ldp x29, x30, [sp, #0x40] [got ldp x29, x30, [sp, #0x40]]
+ok   0xffffffc0081dbe4c: ldr x30, [x18, #-8]! [got ldr x30, [x18, #-8]!]
+ok   0xffffffc0081dbe50: add sp, sp, #0x70 [got add sp, sp, #0x70]
+ok   0xffffffc0081dbe54: autiasp  [got autiasp]
+ok   0xffffffc0081dbe58: ret  [got ret]
+ok   0xffffffc008f65b7c: paciasp  [got paciasp]
+ok   0xffffffc008f65b80: sub sp, sp, #0x70 [got sub sp, sp, #0x70]
+ok   0xffffffc008f65b88: stp x29, x30, [sp, #0x30] [got stp x29, x30, [sp, #0x30]]
+ok   0xffffffc008f65b8c: add x29, sp, #0x30 [got add x29, sp, #0x30]
+ok   0xffffffc008f65b98: stp x20, x19, [sp, #0x60] [got stp x20, x19, [sp, #0x60]]
+ok   0xffffffc008f65be0: ldr x8, [x20, #0x30] [got ldr x8, [x20, #0x30]]
+ok   0xffffffc008f65be8: blr x8 [got blr x8]
+ok   0xffffffc008f659d4: ldar x23, [x9] [got ldar x23, [x9]]
+ok   0xffffffc008f659fc: ldr w9, [x23, #4] [got ldr w9, [x23, #4]]
+ok   0xffffffc008f65a00: cmp w9, #0x15 [got cmp w9, #0x15]
+ok   0xffffffc008f65a04: b.ne #0xffffffc008f65a30 [got b.ne #0xffffffc008f65a30]
+ok   0xffffffc008f65a20: bl #0xffffffc008f5c78c [got bl #0xffffffc008f5c78c]
+ok   0xffffffc008f65ab8: bl #0xffffffc008f65b7c [got bl #0xffffffc008f65b7c]
+ok   0xffffffc008f65abc: ldr x8, [x21, #0xd8] [got ldr x8, [x21, #0xd8]]
+ok   0xffffffc008f659ec: mov w20, w1 [got mov w20, w1]
+ok   0xffffffc008f65bb0: mov x20, x0 [got mov x20, x0]
+ok   symbol bpf_run_sk_reuseport == 0xffffffc008f5c78c
+ok   bpf_run_sk_reuseport keeps x20 (= hash) up to blr x8 at 0xffffffc008f5c7f4
+ok   0xffffffc008f4e154: ldr w8, [x0, #4] [got ldr w8, [x0, #4]]
+ok   0xffffffc008f4e15c: cmp w8, #1 [got cmp w8, #1]
+ok   0xffffffc008f4e164: cmp w8, #0x15 [got cmp w8, #0x15]
+ok   0xffffffc008f4e170: bl #0xffffffc008381398 [got bl #0xffffffc008381398]
+ok   0xffffffc008f4e194: bl #0xffffffc00837dafc [got bl #0xffffffc00837dafc]
+ok   sk_reuseport_prog_free has no RCU call (CVE-2026-52910 unpatched)
+ok   sk_reuseport_prog_free calls __bpf_prog_put / bpf_prog_free directly
+ok   reuseport_attach_prog has the inlined synchronous free and no RCU call
+ok   reuseport_detach_prog has the inlined synchronous free and no RCU call
+ok   begin_new_exec calls posix_cpu_timers_exit (CVE-2026-98260 patched)
+ok   begin_new_exec calls exit_itimers (CVE-2026-98260 patched)
+ok   symbol exec_mmap == 0xffffffc0084fae0c
+ok   posix_cpu_timers_exit and exit_itimers run before exec_mmap
+exploit source: exploit/kn_52910_quest3s.c
+ok   exploit KN_TARGET is the verified __do_sys_capset+0x1f0 gadget
+ok   exploit KN_SELINUX_BLOB points at the {osid=0, sid=1} blob
+ok   exploit root_user / init_user_ns / init_groups match kernel symbols
+ok   exploit forged page type/uid is 1 (BPF_PROG_TYPE_SOCKET_FILTER)
+ok   exploit win check is getuid() == 1
+ok   kernel release string 5.10.252-ge3ce31dc3774 present
+
+66 checks passed, 0 failed

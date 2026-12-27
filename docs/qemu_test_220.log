@@ -1,0 +1,484 @@
+QEMU_LOG x40000u) | (( gfp_t)0x80000u) | (( gfp_t)0x2000u)) & ~(( gf
+QEMU_LOG DUMP page_alloc_id: 226
+QEMU_LOG DUMP rss_trigger_before: # Available triggers:
+QEMU_LOG DUMP rss_trigger_before: # traceon traceoff stacktrace enable_event disable_event
+QEMU_LOG [!] os build unreadable; kernel 5.10.252-ge3ce31dc3774 matches, continuing
+QEMU_LOG [+] target=panther (Quest 3S) kernel=5.10.252-ge3ce31dc3774 verified=1 (3140 / ge3ce31 profile) os_build=
+QEMU_LOG [diag] timer probe=0 read=8192
+QEMU_LOG [ids] timer event candidate=219 count=64
+QEMU_LOG [ids] size=36 -> type=226 count=4114
+QEMU_LOG [ids] size=28 -> type=224 count=4105
+QEMU_LOG [ids] kmem_alloc=219 page_alloc=226 page_free=224
+QEMU_LOG [+] pid=144 cpu=2
+QEMU_LOG [base] pass nt=512 made=512 best=0xffffff7fc0000000 count=419 low21=0xbc730 site=0xffffffd75a4bc730
+QEMU_LOG [+] slide=0x1752200000 target=0xffffffd75a3dbfc8
+QEMU_LOG [+] packet tap ready (shared skb path)
+QEMU_LOG [diag] storm max_gap_ns=174392913
+QEMU_LOG [diag] send ns avg=721525 min=250704 max=11745809
+QEMU_LOG [+] racing timer=100000..540000 step=2000 worker_delay=450000 max_iter=220
+QEMU_LOG [diag] worker round=1 so_ns=3592000 spray_ns=6313201
+QEMU_LOG [diag] race iter=0 timer=100000 send_ns=95005209
+QEMU_LOG [diag] worker round=2 so_ns=3546097 spray_ns=5728704
+QEMU_LOG [diag] race iter=1 timer=102000 send_ns=93605306
+QEMU_LOG [diag] worker round=3 so_ns=3475601 spray_ns=5259504
+QEMU_LOG [diag] race iter=2 timer=104000 send_ns=94763514
+QEMU_LOG [diag] worker round=4 so_ns=3088496 spray_ns=6559313
+QEMU_LOG [diag] race iter=3 timer=106000 send_ns=91159417
+QEMU_LOG [diag] worker round=5 so_ns=3336208 spray_ns=5474096
+QEMU_LOG [diag] race iter=4 timer=108000 send_ns=90534009
+QEMU_LOG [diag] worker round=6 so_ns=3125296 spray_ns=5154000
+QEMU_LOG [diag] race iter=5 timer=110000 send_ns=1969200
+QEMU_LOG [diag] worker round=7 so_ns=3195808 spray_ns=6616801
+QEMU_LOG [diag] race iter=6 timer=112000 send_ns=90209305
+QEMU_LOG [diag] worker round=8 so_ns=3839393 spray_ns=6174704
+QEMU_LOG [diag] race iter=7 timer=114000 send_ns=92351705
+QEMU_LOG [diag] worker round=9 so_ns=3641697 spray_ns=5919792
+QEMU_LOG [diag] race iter=8 timer=116000 send_ns=94521514
+QEMU_LOG [diag] worker round=10 so_ns=3892513 spray_ns=5927488
+QEMU_LOG [diag] race iter=9 timer=118000 send_ns=93340810
+QEMU_LOG [diag] worker round=11 so_ns=3294704 spray_ns=5513505
+QEMU_LOG [diag] race iter=10 timer=120000 send_ns=90552313
+QEMU_LOG [diag] worker round=12 so_ns=3099200 spray_ns=6310609
+QEMU_LOG [diag] race iter=11 timer=122000 send_ns=90187305
+QEMU_LOG [diag] worker round=13 so_ns=3408800 spray_ns=5673888
+QEMU_LOG [diag] race iter=12 timer=124000 send_ns=89810313
+QEMU_LOG [diag] worker round=14 so_ns=6141105 spray_ns=8748801
+QEMU_LOG [diag] race iter=13 timer=126000 send_ns=105169323
+QEMU_LOG [diag] worker round=15 so_ns=3021601 spray_ns=5584400
+QEMU_LOG [diag] race iter=14 timer=128000 send_ns=91357817
+QEMU_LOG [diag] worker round=16 so_ns=4072400 spray_ns=5650289
+QEMU_LOG [diag] race iter=15 timer=130000 send_ns=90004217
+QEMU_LOG [diag] worker round=17 so_ns=4154689 spray_ns=5428608
+QEMU_LOG [diag] race iter=16 timer=132000 send_ns=111533004
+QEMU_LOG [diag] worker round=18 so_ns=3044801 spray_ns=5677104
+QEMU_LOG [diag] race iter=17 timer=134000 send_ns=90578713
+QEMU_LOG [diag] worker round=19 so_ns=4188096 spray_ns=5546401
+QEMU_LOG [diag] race iter=18 timer=136000 send_ns=89543417
+QEMU_LOG [diag] worker round=20 so_ns=3089601 spray_ns=55
+QEMU_LOG BOOT init pid=1
+QEMU_LOG TRACEFS_MOUNTED
+QEMU_LOG RUN_EXPLOIT KN_ITER=220 KN_TMIN=100000 KN_TMAX=540000 KN_STEP=2000 KN_WDELAY=450000
+QEMU_LOG LO up ok
+QEMU_LOG SELFTEST timer_create r=0 errno=0
+QEMU_LOG DUMP selftest_stats: entries: 8
+QEMU_LOG DUMP selftest_stats: overrun: 0
+QEMU_LOG DUMP selftest_stats: commit overrun: 0
+QEMU_LOG DUMP selftest_stats: bytes: 368
+QEMU_LOG DUMP selftest_stats: oldest event ts:     5.849203
+QEMU_LOG DUMP selftest_stats: now ts:     5.874535
+QEMU_LOG DUMP selftest_stats: dropped events: 0
+QEMU_LOG DUMP selftest_stats: read events: 0
+QEMU_LOG DUMP selftest_trace: # tracer: nop
+QEMU_LOG DUMP selftest_trace: #
+QEMU_LOG DUMP selftest_trace: # entries-in-buffer/entries-written: 8/8   #P:6
+QEMU_LOG DUMP selftest_trace: #                                _-----=> irqs-off
+QEMU_LOG DUMP selftest_trace: #                               / _----=> need-resched
+QEMU_LOG DUMP selftest_trace: #                              | / _---=> hardirq/softirq
+QEMU_LOG DUMP selftest_trace: #                              || / _--=> preempt-depth
+QEMU_LOG DUMP selftest_trace: #                              ||| /     delay
+QEMU_LOG DUMP selftest_trace: #           TASK-PID     CPU#  ||||   TIMESTAMP  FUNCTION
+QEMU_LOG DUMP selftest_trace: #              | |         |   ||||      |         |
+QEMU_LOG DUMP selftest_trace:             init-1       [002] ....     5.849203: mm_page_alloc: page=00000000299f66e9 pfn=282458 order=1 migratetype=0 gfp_flags=__GFP_IO|__GFP_FS|__GFP_NOWARN|__GFP_NORETRY|__GFP_COMP|__GFP_NOMEMALLOC
+QEMU_LOG DUMP selftest_trace:             init-1       [002] ....     5.849790: kmem_cache_alloc: call_site=do_timer_create+0x94/0x884 ptr=000000004cc1d128 bytes_req=264 bytes_alloc=264 gfp_flags=GFP_KERNEL|__GFP_ZERO
+QEMU_LOG DUMP selftest_trace:             init-1       [002] ....     5.849930: mm_page_alloc: page=00000000137a55ad pfn=282432 order=0 migratetype=0 gfp_flags=GFP_KERNEL|__GFP_NOWARN|__GFP_NORETRY
+QEMU_LOG DUMP selftest_trace:             init-1       [002] ....     5.849955: kmem_cache_alloc: call_site=__sigqueue_alloc+0xa0/0x1c8 ptr=000000007e9f8bfa bytes_req=80 bytes_alloc=80 gfp_flags=GFP_KERNEL
+QEMU_LOG DUMP selftest_trace:             init-1       [002] ....     5.850660: mm_page_alloc: page=000000002a29c7a3 pfn=282433 order=0 migratetype=0 gfp_flags=GFP_KERNEL|__GFP_NOWARN|__GFP_NORETRY
+QEMU_LOG DUMP selftest_trace:             init-1       [002] ....     5.872839: kmem_cache_alloc: call_site=__arm64_sys_openat+0xf0/0x898 ptr=00000000782ff12f bytes_req=4096 bytes_alloc=4096 gfp_flags=GFP_KERNEL
+QEMU_LOG DUMP selftest_trace:             init-1       [002] ....     5.872939: kmem_cache_alloc: call_site=path_openat+0x50/0x4044 ptr=000000009569003a bytes_req=296 bytes_alloc=320 gfp_flags=GFP_KERNEL|__GFP_ZERO
+QEMU_LOG DUMP selftest_trace:             init-1       [002] ....     5.872960: kmem_cache_alloc: call_site=alloc_empty_file+0x228/0x8d8 ptr=000000005511888e bytes_req=16 bytes_alloc=16 gfp_flags=GFP_KERNEL|__GFP_ZERO
+QEMU_LOG DUMP kmem_alloc_id: 219
+QEMU_LOG DUMP kmem_alloc_fmt: name: kmem_cache_alloc
+QEMU_LOG DUMP kmem_alloc_fmt: ID: 219
+QEMU_LOG DUMP kmem_alloc_fmt: format:
+QEMU_LOG DUMP kmem_alloc_fmt: 	field:unsigned short common_type;	offset:0;	size:2;	signed:0;
+QEMU_LOG DUMP kmem_alloc_fmt: 	field:unsigned char common_flags;	offset:2;	size:1;	signed:0;
+QEMU_LOG DUMP kmem_alloc_fmt: 	field:unsigned char common_preempt_count;	offset:3;	size:1;	signed:0;
+QEMU_LOG DUMP kmem_alloc_fmt: 	field:int common_pid;	offset:4;	size:4;	signed:1;
+QEMU_LOG DUMP kmem_alloc_fmt: 	field:unsigned long call_site;	offset:8;	size:8;	signed:0;
+QEMU_LOG DUMP kmem_alloc_fmt: 	field:const void * ptr;	offset:16;	size:8;	signed:0;
+QEMU_LOG DUMP kmem_alloc_fmt: 	field:size_t bytes_req;	offset:24;	size:8;	signed:0;
+QEMU_LOG DUMP kmem_alloc_fmt: 	field:size_t bytes_alloc;	offset:32;	size:8;	signed:0;
+QEMU_LOG DUMP kmem_alloc_fmt: 	field:gfp_t gfp_flags;	offset:40;	size:4;	signed:0;
+QEMU_LOG DUMP kmem_alloc_fmt: print fmt: "call_site=%pS ptr=%p bytes_req=%zu bytes_alloc
+QEMU_LOG [diag] worker round=35 so_ns=3238592 spray_ns=5636705
+QEMU_LOG [diag] race iter=34 timer=168000 send_ns=92622105
+QEMU_LOG [diag] worker round=36 so_ns=3267600 spray_ns=5769793
+QEMU_LOG [diag] race iter=35 timer=170000 send_ns=1696192
+QEMU_LOG [diag] worker round=37 so_ns=3346800 spray_ns=5782288
+QEMU_LOG [diag] race iter=36 timer=172000 send_ns=92319913
+QEMU_LOG [diag] worker round=38 so_ns=3183696 spray_ns=5458512
+QEMU_LOG [diag] race iter=37 timer=174000 send_ns=124730717
+QEMU_LOG [diag] worker round=39 so_ns=3456688 spray_ns=5437201
+QEMU_LOG [diag] race iter=38 timer=176000 send_ns=90483609
+QEMU_LOG [diag] worker round=70 so_ns=3417505 spray_ns=5793408
+QEMU_LOG [diag] race iter=69 timer=238000 send_ns=92241210
+QEMU_LOG [diag] worker round=71 so_ns=3358400 spray_ns=5563313
+QEMU_LOG [diag] race iter=70 timer=240000 send_ns=98056313
+QEMU_LOG [diag] worker round=72 so_ns=2969200 spray_ns=5688001
+QEMU_LOG [diag] race iter=71 timer=242000 send_ns=89671705
+QEMU_LOG [diag] worker round=73 so_ns=3171600 spray_ns=5460801
+QEMU_LOG [diag] race iter=72 timer=244000 send_ns=90442025
+QEMU_LOG [diag] worker round=74 so_ns=3144401 spray_ns=8543600
+QEMU_LOG [diag] race iter=73 timer=246000 send_ns=93229114
+QEMU_LOG [diag] race iter=104 timer=308000 send_ns=272096
+QEMU_LOG [diag] worker round=105 so_ns=2946497 spray_ns=7308401
+QEMU_LOG [diag] worker round=106 so_ns=3220097 spray_ns=5671808
+QEMU_LOG [diag] race iter=105 timer=310000 send_ns=97127514
+QEMU_LOG [diag] race iter=106 timer=312000 send_ns=293200
+QEMU_LOG [diag] worker round=107 so_ns=3067200 spray_ns=5703105
+QEMU_LOG [diag] race iter=107 timer=314000 send_ns=269504
+QEMU_LOG [diag] worker round=108 so_ns=3120704 spray_ns=6282801
+QEMU_LOG [diag] worker round=109 so_ns=3324400 spray_ns=5855313
+QEMU_LOG [diag] race iter=108 timer=316000 send_ns=90391609
+QEMU_LOG [diag] race iter=140 timer=380000 send_ns=268896
+QEMU_LOG [diag] worker round=141 so_ns=3130993 spray_ns=5798496
+QEMU_LOG [diag] race iter=141 timer=382000 send_ns=294400
+QEMU_LOG [diag] worker round=142 so_ns=3323200 spray_ns=6768705
+QEMU_LOG [diag] worker round=143 so_ns=2958592 spray_ns=5454305
+QEMU_LOG [diag] race iter=142 timer=384000 send_ns=349696
+QEMU_LOG [diag] worker round=144 so_ns=3216304 spray_ns=6197105
+QEMU_LOG [diag] race iter=143 timer=386000 send_ns=89957305
+QEMU_LOG [diag] worker round=145 so_ns=3459809 spray_ns=5726096
+QEMU_LOG [diag] race iter=144 timer=388000 send_ns=90914217
+QEMU_LOG [diag] worker round=176 so_ns=3047489 spray_ns=6415200
+QEMU_LOG [diag] worker round=177 so_ns=3522400 spray_ns=5538209
+QEMU_LOG [diag] race iter=176 timer=452000 send_ns=98013418
+QEMU_LOG [diag] race iter=177 timer=454000 send_ns=274000
+QEMU_LOG [diag] worker round=178 so_ns=3018193 spray_ns=5275504
+QEMU_LOG [diag] race iter=178 timer=456000 send_ns=271904
+QEMU_LOG [diag] worker round=179 so_ns=3622400 spray_ns=5628609
+QEMU_LOG [diag] race iter=179 timer=458000 send_ns=276400
+QEMU_LOG [diag] worker round=180 so_ns=3896208 spray_ns=5768001
+QEMU_LOG [diag] race iter=180 timer=460000 send_ns=268096
+QEMU_LOG [-] no UAF hit after 220 iterations
+QEMU_LOG CHILD_EXIT path=/exploit status=0x100
+QEMU_LOG DUMP kmem_alloc_en: 1*
+QEMU_LOG DUMP rss_trigger_after: enable_event:kmem:mm_page_free:unlimited
+QEMU_LOG DUMP rss_trigger_after: enable_event:kmem:mm_page_alloc:unlimited
+QEMU_LOG DUMP rss_trigger_after: enable_event:kmem:kmem_cache_alloc:unlimited
+QEMU_LOG DUMP rss_trigger_after: disable_event:kmem:kmem_cache_free:unlimited
+QEMU_LOG DUMP rss_trigger_after: disable_event:kmem:kmalloc_node:unlimited
+QEMU_LOG DUMP rss_trigger_after: disable_event:kmem:kmalloc:unlimited
+QEMU_LOG DUMP cpu2_stats: entries: 0
+QEMU_LOG
+QEMU_LOG %.*s
+QEMU_LOG [diag] race iter=19 timer=138000 send_ns=96422522
+QEMU_LOG [diag] worker round=21 so_ns=3614896 spray_ns=5646209
+QEMU_LOG [diag] race iter=20 timer=140000 send_ns=94580105
+QEMU_LOG [diag] worker round=22 so_ns=3691408 spray_ns=6084801
+QEMU_LOG [diag] race iter=21 timer=142000 send_ns=103758506
+QEMU_LOG [diag] worker round=23 so_ns=4025600 spray_ns=5791089
+QEMU_LOG [diag] race iter=22 timer=144000 send_ns=93846121
+QEMU_LOG [diag] worker round=24 so_ns=3654305 spray_ns=7009504
+QEMU_LOG [diag] race iter=23 timer=146000 send_ns=503008
+QEMU_LOG [diag] worker round=25 so_ns=3042192 spray_ns=6515201
+QEMU_LOG [diag] race iter=24 timer=148000 send_ns=94443417
+QEMU_LOG [diag] worker round=26 so_ns=3126688 spray_ns=5596209
+QEMU_LOG [diag] race iter=25 timer=150000 send_ns=93879609
+QEMU_LOG [diag] worker round=27 so_ns=3535201 spray_ns=10427601
+QEMU_LOG [diag] race iter=26 timer=152000 send_ns=106958123
+QEMU_LOG [diag] worker round=28 so_ns=2985105 spray_ns=6787696
+QEMU_LOG [diag] race iter=27 timer=154000 send_ns=93557209
+QEMU_LOG [diag] worker round=29 so_ns=3055904 spray_ns=5677505
+QEMU_LOG [diag] race iter=28 timer=156000 send_ns=90435817
+QEMU_LOG [diag] worker round=30 so_ns=3609200 spray_ns=8288593
+QEMU_LOG [diag] race iter=29 timer=158000 send_ns=94236313
+QEMU_LOG [diag] worker round=31 so_ns=3608401 spray_ns=7492401
+QEMU_LOG [diag] race iter=30 timer=160000 send_ns=91444010
+QEMU_LOG [diag] worker round=32 so_ns=4083296 spray_ns=6383105
+QEMU_LOG [diag] race iter=31 timer=162000 send_ns=93503513
+QEMU_LOG [diag] worker round=33 so_ns=4061809 spray_ns=6909296
+QEMU_LOG [diag] race iter=32 timer=164000 send_ns=95641002
+QEMU_LOG [diag] worker round=34 so_ns=3025504 spray_ns=5840288
+QEMU_LOG [diag] race iter=33 timer=166000 send_ns=92826601
+QEMU_LOG [diag] worker round=40 so_ns=3067312 spray_ns=5668992
+QEMU_LOG [diag] race iter=39 timer=178000 send_ns=90250521
+QEMU_LOG [diag] worker round=41 so_ns=3396497 spray_ns=5794208
+QEMU_LOG [diag] race iter=40 timer=180000 send_ns=90402410
+QEMU_LOG [diag] worker round=42 so_ns=3196992 spray_ns=5530705
+QEMU_LOG [diag] race iter=41 timer=182000 send_ns=93373002
+QEMU_LOG [diag] worker round=43 so_ns=3545904 spray_ns=6128912
+QEMU_LOG [diag] race iter=42 timer=184000 send_ns=105741515
+QEMU_LOG [diag] worker round=44 so_ns=3111088 spray_ns=5616609
+QEMU_LOG [diag] race iter=43 timer=186000 send_ns=90132217
+QEMU_LOG [diag] worker round=45 so_ns=3302208 spray_ns=8402897
+QEMU_LOG [diag] race iter=44 timer=188000 send_ns=93813913
+QEMU_LOG [diag] worker round=46 so_ns=3306592 spray_ns=5471505
+QEMU_LOG [diag] race iter=45 timer=190000 send_ns=92179113
+QEMU_LOG [diag] worker round=47 so_ns=4135105 spray_ns=5491792
+QEMU_LOG [diag] race iter=46 timer=192000 send_ns=90197209
+QEMU_LOG [diag] worker round=48 so_ns=2912096 spray_ns=5792208
+QEMU_LOG [diag] race iter=47 timer=194000 send_ns=91056313
+QEMU_LOG [diag] worker round=49 so_ns=3013904 spray_ns=5810801
+QEMU_LOG [diag] race iter=48 timer=196000 send_ns=104642907
+QEMU_LOG [diag] worker round=50 so_ns=3027809 spray_ns=5804992
+QEMU_LOG [diag] race iter=49 timer=198000 send_ns=91614713
+QEMU_LOG [diag] worker round=51 so_ns=3291105 spray_ns=5941200
+QEMU_LOG [diag] race iter=50 timer=200000 send_ns=90238313
+QEMU_LOG [diag] worker round=52 so_ns=2967904 spray_ns=6315089
+QEMU_LOG [diag] race iter=51 timer=202000 send_ns=90533113
+QEMU_LOG [diag] worker round=53 so_ns=3529905 spray_ns=5422496
+QEMU_LOG [diag] race iter=52 timer=204000 send_ns=495505
+QEMU_LOG [diag] worker round=54 so_ns=3865809 spray_ns=5635200
+QEMU_LOG [diag] race iter=53 timer=206000 send_ns=90995705
+QEMU_LOG [diag] worker round=55 so_ns=3218097 spray_ns=6663392
+QEMU_LOG [diag] race iter=54 timer=208000 send_ns=92207017
+QEMU_LOG [diag] worker round=56 so_ns=3633104 spray_ns=6998705
+QEMU_LOG [diag] race iter=55 timer=210000 send_ns=92650201
+QEMU_LOG [diag] worker round=57 so_ns=3305504 spray_ns=5970497
+QEMU_LOG [diag] race iter=56 timer=212000 send_ns=91831417
+QEMU_LOG [diag] worker round=58 so_ns=3113904 spray_ns=5749489
+QEMU_LOG [diag] race iter=57 timer=214000 send_ns=93949513
+QEMU_LOG [diag] worker round=59 so_ns=3706704 spray_ns=5756401
+QEMU_LOG [diag] race iter=58 timer=216000 send_ns=104346714
+QEMU_LOG [diag] worker round=60 so_ns=3165808 spray_ns=5760097
+QEMU_LOG [diag] race iter=59 timer=218000 send_ns=91785913
+QEMU_LOG [diag] worker round=61 so_ns=2968897 spray_ns=5619904
+QEMU_LOG [diag] race iter=60 timer=220000 send_ns=90847913
+QEMU_LOG [diag] worker round=62 so_ns=3711009 spray_ns=7694704
+QEMU_LOG [diag] race iter=61 timer=222000 send_ns=92492505
+QEMU_LOG [diag] worker round=63 so_ns=3039904 spray_ns=5430896
+QEMU_LOG [diag] race iter=62 timer=224000 send_ns=91880217
+QEMU_LOG [diag] worker round=64 so_ns=3448688 spray_ns=5926113
+QEMU_LOG [diag] race iter=63 timer=226000 send_ns=91875609
+QEMU_LOG [diag] worker round=65 so_ns=3109313 spray_ns=5501888
+QEMU_LOG [diag] race iter=64 timer=228000 send_ns=89965705
+QEMU_LOG [diag] worker round=66 so_ns=3255009 spray_ns=5451600
+QEMU_LOG [diag] race iter=65 timer=230000 send_ns=89668201
+QEMU_LOG [diag] worker round=67 so_ns=3413713 spray_ns=5659296
+QEMU_LOG [diag] race iter=66 timer=232000 send_ns=89935417
+QEMU_LOG [diag] worker round=68 so_ns=2971600 spray_ns=6093505
+QEMU_LOG [diag] race iter=67 timer=234000 send_ns=97772217
+QEMU_LOG [diag] worker round=69 so_ns=3380305 spray_ns=5638592
+QEMU_LOG [diag] race iter=68 timer=236000 send_ns=90910218
+QEMU_LOG [diag] worker round=75 so_ns=3054896 spray_ns=5822401
+QEMU_LOG [diag] race iter=74 timer=248000 send_ns=90023705
+QEMU_LOG [diag] worker round=76 so_ns=3411504 spray_ns=5993105
+QEMU_LOG [diag] race iter=75 timer=250000 send_ns=90171513
+QEMU_LOG [diag] worker round=77 so_ns=3141905 spray_ns=5275392
+QEMU_LOG [diag] race iter=76 timer=252000 send_ns=90342009
+QEMU_LOG [diag] worker round=78 so_ns=3462401 spray_ns=5332896
+QEMU_LOG [diag] race iter=77 timer=254000 send_ns=91389817
+QEMU_LOG [diag] worker round=79 so_ns=3308401 spray_ns=5517696
+QEMU_LOG [diag] race iter=78 timer=256000 send_ns=91679306
+QEMU_LOG [diag] worker round=80 so_ns=3900800 spray_ns=5892401
+QEMU_LOG [diag] race iter=79 timer=258000 send_ns=90516809
+QEMU_LOG [diag] worker round=81 so_ns=3528096 spray_ns=5785313
+QEMU_LOG [diag] race iter=80 timer=260000 send_ns=91893705
+QEMU_LOG [diag] worker round=82 so_ns=3572992 spray_ns=7371201
+QEMU_LOG [diag] race iter=81 timer=262000 send_ns=98492313
+QEMU_LOG [diag] worker round=83 so_ns=3385393 spray_ns=5713312
+QEMU_LOG [diag] race iter=82 timer=264000 send_ns=97482698
+QEMU_LOG [diag] worker round=84 so_ns=3217505 spray_ns=5521600
+QEMU_LOG [diag] race iter=83 timer=266000 send_ns=90047305
+QEMU_LOG [diag] worker round=85 so_ns=3112288 spray_ns=5966704
+QEMU_LOG [diag] race iter=84 timer=268000 send_ns=90400218
+QEMU_LOG [diag] worker round=86 so_ns=3550289 spray_ns=6462608
+QEMU_LOG [diag] race iter=85 timer=270000 send_ns=90950009
+QEMU_LOG [diag] worker round=87 so_ns=3164209 spray_ns=5577600
+QEMU_LOG [diag] race iter=86 timer=272000 send_ns=90195705
+QEMU_LOG [diag] worker round=88 so_ns=2954097 spray_ns=5804000
+QEMU_LOG [diag] race iter=87 timer=274000 send_ns=91164217
+QEMU_LOG [diag] worker round=89 so_ns=3028304 spray_ns=7716705
+QEMU_LOG [diag] race iter=88 timer=276000 send_ns=89915609
+QEMU_LOG [diag] worker round=90 so_ns=3464288 spray_ns=5685409
+QEMU_LOG [diag] race iter=89 timer=278000 send_ns=99119322
+QEMU_LOG [diag] race iter=90 timer=280000 send_ns=274400
+QEMU_LOG [diag] worker round=91 so_ns=4150288 spray_ns=6082401
+QEMU_LOG [diag] race iter=91 timer=282000 send_ns=283296
+QEMU_LOG [diag] worker round=92 so_ns=3674608 spray_ns=14072402
+QEMU_LOG [diag] worker round=93 so_ns=3005200 spray_ns=7522097
+QEMU_LOG [diag] race iter=92 timer=284000 send_ns=100559706
+QEMU_LOG [diag] worker round=94 so_ns=3309904 spray_ns=9302705
+QEMU_LOG [diag] race iter=93 timer=286000 send_ns=96428505
+QEMU_LOG [diag] worker round=95 so_ns=3025312 spray_ns=5714289
+QEMU_LOG [diag] race iter=94 timer=288000 send_ns=97329209
+QEMU_LOG [diag] worker round=96 so_ns=3294688 spray_ns=5976305
+QEMU_LOG [diag] race iter=95 timer=290000 send_ns=90732409
+QEMU_LOG [diag] worker round=97 so_ns=3453392 spray_ns=5574609
+QEMU_LOG [diag] race iter=96 timer=292000 send_ns=91979513
+QEMU_LOG [diag] worker round=98 so_ns=3833808 spray_ns=5958289
+QEMU_LOG [diag] race iter=97 timer=294000 send_ns=95877513
+QEMU_LOG [diag] worker round=99 so_ns=3011408 spray_ns=5778896
+QEMU_LOG [diag] race iter=98 timer=296000 send_ns=351009
+QEMU_LOG [diag] worker round=100 so_ns=3359296 spray_ns=6233697
+QEMU_LOG [diag] race iter=99 timer=298000 send_ns=89461609
+QEMU_LOG [diag] race iter=100 timer=300000 send_ns=352304
+QEMU_LOG [diag] worker round=101 so_ns=3331505 spray_ns=5542096
+QEMU_LOG [diag] worker round=102 so_ns=3143201 spray_ns=5382896
+QEMU_LOG [diag] race iter=101 timer=302000 send_ns=92798906
+QEMU_LOG [diag] worker round=103 so_ns=4252497 spray_ns=6350705
+QEMU_LOG [diag] race iter=102 timer=304000 send_ns=90921513
+QEMU_LOG [diag] worker round=104 so_ns=3846400 spray_ns=9037297
+QEMU_LOG [diag] race iter=103 timer=306000 send_ns=92181401
+QEMU_LOG [diag] worker round=110 so_ns=3508401 spray_ns=5935008
+QEMU_LOG [diag] race iter=109 timer=318000 send_ns=310592
+QEMU_LOG [diag] worker round=111 so_ns=3093505 spray_ns=5590096
+QEMU_LOG [diag] race iter=110 timer=320000 send_ns=89706809
+QEMU_LOG [diag] worker round=112 so_ns=2991601 spray_ns=7649104
+QEMU_LOG [diag] race iter=111 timer=322000 send_ns=92303210
+QEMU_LOG [diag] race iter=112 timer=324000 send_ns=268496
+QEMU_LOG [diag] worker round=113 so_ns=3031696 spray_ns=5794097
+QEMU_LOG [diag] worker round=114 so_ns=3155392 spray_ns=5603201
+QEMU_LOG [diag] race iter=113 timer=326000 send_ns=96046698
+QEMU_LOG [diag] worker round=115 so_ns=3998000 spray_ns=5536401
+QEMU_LOG [diag] race iter=114 timer=328000 send_ns=90251209
+QEMU_LOG [diag] race iter=115 timer=330000 send_ns=269008
+QEMU_LOG [diag] worker round=116 so_ns=3002704 spray_ns=6493089
+QEMU_LOG [diag] race iter=116 timer=332000 send_ns=288304
+QEMU_LOG [diag] worker round=117 so_ns=3081792 spray_ns=5666401
+QEMU_LOG [diag] worker round=118 so_ns=4062400 spray_ns=5649905
+QEMU_LOG [diag] race iter=117 timer=334000 send_ns=91637417
+QEMU_LOG [diag] race iter=118 timer=336000 send_ns=270400
+QEMU_LOG [diag] worker round=119 so_ns=2940304 spray_ns=6174593
+QEMU_LOG [diag] worker round=120 so_ns=3078401 spray_ns=5572400
+QEMU_LOG [diag] race iter=119 timer=338000 send_ns=90829305
+QEMU_LOG [diag] race iter=120 timer=340000 send_ns=276800
+QEMU_LOG [diag] worker round=121 so_ns=3030689 spray_ns=7233200
+QEMU_LOG [diag] race iter=121 timer=342000 send_ns=281392
+QEMU_LOG [diag] worker round=122 so_ns=3119889 spray_ns=5265104
+QEMU_LOG [diag] race iter=122 timer=344000 send_ns=271888
+QEMU_LOG [diag] worker round=123 so_ns=3241504 spray_ns=6519505
+QEMU_LOG [diag] worker round=124 so_ns=3986513 spray_ns=5608192
+QEMU_LOG [diag] race iter=123 timer=346000 send_ns=89614905
+QEMU_LOG [diag] race iter=124 timer=348000 send_ns=288000
+QEMU_LOG [diag] worker round=125 so_ns=2968896 spray_ns=5353201
+QEMU_LOG [diag] race iter=125 timer=350000 send_ns=264800
+QEMU_LOG [diag] worker round=126 so_ns=2950112 spray_ns=6192897
+QEMU_LOG [diag] worker round=127 so_ns=3452304 spray_ns=5778001
+QEMU_LOG [diag] race iter=126 timer=352000 send_ns=90959209
+QEMU_LOG [diag] race iter=127 timer=354000 send_ns=283904
+QEMU_LOG [diag] worker round=128 so_ns=3044304 spray_ns=5606193
+QEMU_LOG [diag] worker round=129 so_ns=3553504 spray_ns=6479393
+QEMU_LOG [diag] race iter=128 timer=356000 send_ns=97349898
+QEMU_LOG [diag] worker round=130 so_ns=3243296 spray_ns=5787200
+QEMU_LOG [diag] race iter=129 timer=358000 send_ns=94394217
+QEMU_LOG [diag] worker round=131 so_ns=3328592 spray_ns=5483105
+QEMU_LOG [diag] race iter=130 timer=360000 send_ns=91444905
+QEMU_LOG [diag] race iter=131 timer=362000 send_ns=303296
+QEMU_LOG [diag] worker round=132 so_ns=3165408 spray_ns=6415905
+QEMU_LOG [diag] worker round=133 so_ns=3598704 spray_ns=6339601
+QEMU_LOG [diag] race iter=132 timer=364000 send_ns=92819513
+QEMU_LOG [diag] race iter=133 timer=366000 send_ns=275200
+QEMU_LOG [diag] worker round=134 so_ns=3203296 spray_ns=6242801
+QEMU_LOG [diag] worker round=135 so_ns=3014497 spray_ns=5588592
+QEMU_LOG [diag] race iter=134 timer=368000 send_ns=90167801
+QEMU_LOG [diag] race iter=135 timer=370000 send_ns=269600
+QEMU_LOG [diag] worker round=136 so_ns=2826592 spray_ns=5945008
+QEMU_LOG [diag] race iter=136 timer=372000 send_ns=290800
+QEMU_LOG [diag] worker round=137 so_ns=3145792 spray_ns=5471905
+QEMU_LOG [diag] race iter=137 timer=374000 send_ns=283408
+QEMU_LOG [diag] worker round=138 so_ns=2948209 spray_ns=5216096
+QEMU_LOG [diag] race iter=138 timer=376000 send_ns=277088
+QEMU_LOG [diag] worker round=139 so_ns=3392992 spray_ns=5542400
+QEMU_LOG [diag] race iter=139 timer=378000 send_ns=275104
+QEMU_LOG [diag] worker round=140 so_ns=2895104 spray_ns=5842096
+QEMU_LOG [diag] race iter=145 timer=390000 send_ns=353104
+QEMU_LOG [diag] worker round=146 so_ns=4600592 spray_ns=5331905
+QEMU_LOG [diag] race iter=146 timer=392000 send_ns=266992
+QEMU_LOG [diag] worker round=147 so_ns=3360993 spray_ns=6906512
+QEMU_LOG [diag] worker round=148 so_ns=3229312 spray_ns=5374688
+QEMU_LOG [diag] race iter=147 timer=394000 send_ns=91198697
+QEMU_LOG [diag] race iter=148 timer=396000 send_ns=284896
+QEMU_LOG [diag] worker round=149 so_ns=2964097 spray_ns=6471008
+QEMU_LOG [diag] race iter=149 timer=398000 send_ns=279392
+QEMU_LOG [diag] worker round=150 so_ns=2943408 spray_ns=5584897
+QEMU_LOG [diag] worker round=151 so_ns=3590800 spray_ns=5628897
+QEMU_LOG [diag] race iter=150 timer=400000 send_ns=96786106
+QEMU_LOG [diag] race iter=151 timer=402000 send_ns=274000
+QEMU_LOG [diag] worker round=152 so_ns=3294400 spray_ns=5781505
+QEMU_LOG [diag] race iter=152 timer=404000 send_ns=310608
+QEMU_LOG [diag] worker round=153 so_ns=3797200 spray_ns=5771505
+QEMU_LOG [diag] worker round=154 so_ns=3409905 spray_ns=5376496
+QEMU_LOG [diag] race iter=153 timer=406000 send_ns=90998809
+QEMU_LOG [diag] race iter=154 timer=408000 send_ns=282592
+QEMU_LOG [diag] worker round=155 so_ns=4043905 spray_ns=6104992
+QEMU_LOG [diag] race iter=155 timer=410000 send_ns=286096
+QEMU_LOG [diag] worker round=156 so_ns=3568609 spray_ns=6229600
+QEMU_LOG [diag] worker round=157 so_ns=4108496 spray_ns=5559201
+QEMU_LOG [diag] race iter=156 timer=412000 send_ns=91220009
+QEMU_LOG [diag] race iter=157 timer=414000 send_ns=271104
+QEMU_LOG [diag] worker round=158 so_ns=3091408 spray_ns=5472593
+QEMU_LOG [diag] worker round=159 so_ns=3256800 spray_ns=6319297
+QEMU_LOG [diag] race iter=158 timer=416000 send_ns=98244906
+QEMU_LOG [diag] race iter=159 timer=418000 send_ns=269104
+QEMU_LOG [diag] worker round=160 so_ns=2962800 spray_ns=6356705
+QEMU_LOG [diag] race iter=160 timer=420000 send_ns=337104
+QEMU_LOG [diag] worker round=161 so_ns=4291312 spray_ns=6011489
+QEMU_LOG [diag] worker round=162 so_ns=3524897 spray_ns=7032704
+QEMU_LOG [diag] race iter=161 timer=422000 send_ns=91747705
+QEMU_LOG [diag] race iter=162 timer=424000 send_ns=278592
+QEMU_LOG [diag] worker round=163 so_ns=3155793 spray_ns=5638000
+QEMU_LOG [diag] worker round=164 so_ns=3044112 spray_ns=6517297
+QEMU_LOG [diag] race iter=163 timer=426000 send_ns=90519017
+QEMU_LOG [diag] race iter=164 timer=428000 send_ns=333808
+QEMU_LOG [diag] worker round=165 so_ns=3244512 spray_ns=5541697
+QEMU_LOG [diag] race iter=165 timer=430000 send_ns=270896
+QEMU_LOG [diag] worker round=166 so_ns=3135697 spray_ns=5799104
+QEMU_LOG [diag] race iter=166 timer=432000 send_ns=338800
+QEMU_LOG [diag] worker round=167 so_ns=4137904 spray_ns=5884689
+QEMU_LOG [diag] race iter=167 timer=434000 send_ns=282192
+QEMU_LOG [diag] worker round=168 so_ns=3055104 spray_ns=6578401
+QEMU_LOG [diag] race iter=168 timer=436000 send_ns=338304
+QEMU_LOG [diag] worker round=169 so_ns=3598000 spray_ns=5602896
+QEMU_LOG [diag] race iter=169 timer=438000 send_ns=354400
+QEMU_LOG [diag] worker round=170 so_ns=3376000 spray_ns=6434001
+QEMU_LOG [diag] race iter=170 timer=440000 send_ns=306608
+QEMU_LOG [diag] worker round=171 so_ns=3299712 spray_ns=5599793
+QEMU_LOG [diag] race iter=171 timer=442000 send_ns=278992
+QEMU_LOG [diag] worker round=172 so_ns=3246608 spray_ns=5457201
+QEMU_LOG [diag] worker round=173 so_ns=3480496 spray_ns=5351505
+QEMU_LOG [diag] race iter=172 timer=444000 send_ns=90407609
+QEMU_LOG [diag] race iter=173 timer=446000 send_ns=329296
+QEMU_LOG [diag] worker round=174 so_ns=3134193 spray_ns=5844496
+QEMU_LOG [diag] race iter=174 timer=448000 send_ns=265200
+QEMU_LOG [diag] worker round=175 so_ns=3117105 spray_ns=9166097
+QEMU_LOG [diag] race iter=175 timer=450000 send_ns=273504
+QEMU_LOG [diag] worker round=181 so_ns=2978001 spray_ns=5790592
+QEMU_LOG [diag] race iter=181 timer=462000 send_ns=389696
+QEMU_LOG [diag] worker round=182 so_ns=3322609 spray_ns=5727088
+QEMU_LOG [diag] race iter=182 timer=464000 send_ns=273104
+QEMU_LOG [diag] worker round=183 so_ns=2902592 spray_ns=5241200
+QEMU_LOG [diag] race iter=183 timer=466000 send_ns=277392
+QEMU_LOG [diag] worker round=184 so_ns=3378705 spray_ns=6863696
+QEMU_LOG [diag] race iter=184 timer=468000 send_ns=378800
+QEMU_LOG [diag] worker round=185 so_ns=3867696 spray_ns=6085297
+QEMU_LOG [diag] race iter=185 timer=470000 send_ns=309392
+QEMU_LOG [diag] worker round=186 so_ns=3238001 spray_ns=5394496
+QEMU_LOG [diag] race iter=186 timer=472000 send_ns=269600
+QEMU_LOG [diag] worker round=187 so_ns=3404208 spray_ns=6266993
+QEMU_LOG [diag] worker round=188 so_ns=3161600 spray_ns=5997505
+QEMU_LOG [diag] race iter=187 timer=474000 send_ns=90913113
+QEMU_LOG [diag] race iter=188 timer=476000 send_ns=271089
+QEMU_LOG [diag] worker round=189 so_ns=3028704 spray_ns=5430496
+QEMU_LOG [diag] race iter=189 timer=478000 send_ns=307904
+QEMU_LOG [diag] worker round=190 so_ns=3665600 spray_ns=5531313
+QEMU_LOG [diag] race iter=190 timer=480000 send_ns=285904
+QEMU_LOG [diag] worker round=191 so_ns=3256496 spray_ns=5911793
+QEMU_LOG [diag] race iter=191 timer=482000 send_ns=285696
+QEMU_LOG [diag] worker round=192 so_ns=3904705 spray_ns=5845792
+QEMU_LOG [diag] race iter=192 timer=484000 send_ns=293697
+QEMU_LOG [diag] worker round=193 so_ns=3245408 spray_ns=5322400
+QEMU_LOG [diag] race iter=193 timer=486000 send_ns=284208
+QEMU_LOG [diag] worker round=194 so_ns=3301889 spray_ns=5347408
+QEMU_LOG [diag] race iter=194 timer=488000 send_ns=268496
+QEMU_LOG [diag] worker round=195 so_ns=3473088 spray_ns=6351201
+QEMU_LOG [diag] race iter=195 timer=490000 send_ns=289408
+QEMU_LOG [diag] worker round=196 so_ns=3286497 spray_ns=5590800
+QEMU_LOG [diag] race iter=196 timer=492000 send_ns=277504
+QEMU_LOG [diag] worker round=197 so_ns=3033904 spray_ns=5278193
+QEMU_LOG [diag] race iter=197 timer=494000 send_ns=265408
+QEMU_LOG [diag] worker round=198 so_ns=3031696 spray_ns=5589008
+QEMU_LOG [diag] race iter=198 timer=496000 send_ns=317600
+QEMU_LOG [diag] worker round=199 so_ns=3252593 spray_ns=5583296
+QEMU_LOG [diag] race iter=199 timer=498000 send_ns=268400
+QEMU_LOG [diag] worker round=200 so_ns=3310497 spray_ns=6135296
+QEMU_LOG [*] iteration=200 timer_ns=498000
+QEMU_LOG DUMP cpu2_stats: overrun: 0
+QEMU_LOG DUMP cpu2_stats: commit overrun: 0
+QEMU_LOG DUMP cpu2_stats: bytes: 0
+QEMU_LOG DUMP cpu2_stats: oldest event ts:     7.456379
+QEMU_LOG DUMP cpu2_stats: now ts:    43.782234
+QEMU_LOG DUMP cpu2_stats: dropped events: 0
+QEMU_LOG DUMP cpu2_stats: read events: 1059
+QEMU_LOG TEST_DONE
